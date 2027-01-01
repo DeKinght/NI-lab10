@@ -46,4 +46,6 @@ Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
 
+Paweł Czarnecki - documentation improvements, bug fixes
+
 """

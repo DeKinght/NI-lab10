@@ -2,3 +2,6 @@ venv/
 __pycache__/
 .coverage
 htmlcov/
+.venv/
+program.prof
+docs-output/
